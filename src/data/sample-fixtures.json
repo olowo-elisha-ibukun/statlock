@@ -4,97 +4,135 @@
     "date": "2026-06-12"
   },
   "errors": {},
-  "results": 3,
+  "results": 16,
   "response": [
     {
-      "fixture": {
-        "id": 1001,
-        "date": "2026-06-12T12:30:00+00:00",
-        "timestamp": 1718317800,
-        "status": {
-          "long": "Match Finished",
-          "short": "FT"
-        }
-      },
-      "league": {
-        "name": "Premier League",
-        "country": "England"
-      },
-      "teams": {
-        "home": { "name": "Manchester United" },
-        "away": { "name": "Chelsea" }
-      },
-      "goals": {
-        "home": 2,
-        "away": 1
-      },
-      "odds": {
-        "home": 1.85,
-        "draw": 3.40,
-        "away": 4.10
-      },
-      "homeRecentForm": ["W", "D", "W", "W"],
-      "awayRecentForm": ["L", "W", "L", "D"]
+      "fixture": { "id": 2001, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 39, "name": "Premier League", "country": "England" },
+      "teams": { "home": { "name": "Arsenal" }, "away": { "name": "Chelsea" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 1.82, "draw": 3.65, "away": 4.15 },
+      "homeRecentForm": ["W", "W", "D", "W"], "awayRecentForm": ["W", "L", "D", "W"]
     },
     {
-      "fixture": {
-        "id": 1002,
-        "date": "2026-06-12T15:00:00+00:00",
-        "timestamp": 1718326800,
-        "status": {
-          "long": "Match Finished",
-          "short": "FT"
-        }
-      },
-      "league": {
-        "name": "La Liga",
-        "country": "Spain"
-      },
-      "teams": {
-        "home": { "name": "Real Madrid" },
-        "away": { "name": "Barcelona" }
-      },
-      "goals": {
-        "home": 3,
-        "away": 2
-      },
-      "odds": {
-        "home": 2.10,
-        "draw": 3.20,
-        "away": 3.30
-      },
-      "homeRecentForm": ["W", "W", "W"],
-      "awayRecentForm": ["W", "D", "L"]
+      "fixture": { "id": 2002, "date": "2026-06-12T13:30:00+00:00", "timestamp": 1781271000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 39, "name": "Premier League", "country": "England" },
+      "teams": { "home": { "name": "Manchester City" }, "away": { "name": "Liverpool" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.05, "draw": 3.55, "away": 3.25 },
+      "homeRecentForm": ["W", "D", "W", "W"], "awayRecentForm": ["W", "W", "L", "W"]
     },
     {
-      "fixture": {
-        "id": 1003,
-        "date": "2026-06-12T18:00:00+00:00",
-        "timestamp": 1718336400,
-        "status": {
-          "long": "Match Finished",
-          "short": "FT"
-        }
-      },
-      "league": {
-        "name": "Bundesliga",
-        "country": "Germany"
-      },
-      "teams": {
-        "home": { "name": "Bayern Munich" },
-        "away": { "name": "Borussia Dortmund" }
-      },
-      "goals": {
-        "home": 1,
-        "away": 2
-      },
-      "odds": {
-        "home": 1.90,
-        "draw": 3.50,
-        "away": 3.80
-      },
-      "homeRecentForm": ["W", "W", "D"],
-      "awayRecentForm": ["W", "W", "W"]
+      "fixture": { "id": 2003, "date": "2026-06-12T16:00:00+00:00", "timestamp": 1781280000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 39, "name": "Premier League", "country": "England" },
+      "teams": { "home": { "name": "Tottenham Hotspur" }, "away": { "name": "Newcastle United" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.45, "draw": 3.55, "away": 2.70 },
+      "homeRecentForm": ["L", "W", "D", "W"], "awayRecentForm": ["W", "W", "D", "L"]
+    },
+    {
+      "fixture": { "id": 2019, "date": "2026-06-12T18:30:00+00:00", "timestamp": 1781289000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 39, "name": "Premier League", "country": "England" },
+      "teams": { "home": { "name": "Manchester United" }, "away": { "name": "Aston Villa" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.00, "draw": 3.50, "away": 3.60 },
+      "homeRecentForm": ["W", "D", "W", "L"], "awayRecentForm": ["W", "W", "D", "W"]
+    },
+    {
+      "fixture": { "id": 2004, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 140, "name": "La Liga", "country": "Spain" },
+      "teams": { "home": { "name": "Real Madrid" }, "away": { "name": "Barcelona" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.20, "draw": 3.50, "away": 3.05 },
+      "homeRecentForm": ["W", "W", "D", "W"], "awayRecentForm": ["W", "D", "W", "W"]
+    },
+    {
+      "fixture": { "id": 2005, "date": "2026-06-12T13:30:00+00:00", "timestamp": 1781271000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 140, "name": "La Liga", "country": "Spain" },
+      "teams": { "home": { "name": "Atletico Madrid" }, "away": { "name": "Girona" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 1.78, "draw": 3.60, "away": 4.50 },
+      "homeRecentForm": ["W", "D", "W", "W"], "awayRecentForm": ["L", "W", "W", "D"]
+    },
+    {
+      "fixture": { "id": 2006, "date": "2026-06-12T16:00:00+00:00", "timestamp": 1781280000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 140, "name": "La Liga", "country": "Spain" },
+      "teams": { "home": { "name": "Sevilla" }, "away": { "name": "Valencia" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.15, "draw": 3.30, "away": 3.45 },
+      "homeRecentForm": ["D", "L", "W", "D"], "awayRecentForm": ["W", "D", "L", "W"]
+    },
+    {
+      "fixture": { "id": 2007, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 78, "name": "Bundesliga", "country": "Germany" },
+      "teams": { "home": { "name": "Bayern Munich" }, "away": { "name": "Borussia Dortmund" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 1.72, "draw": 4.10, "away": 4.30 },
+      "homeRecentForm": ["W", "W", "W", "D"], "awayRecentForm": ["W", "L", "W", "D"]
+    },
+    {
+      "fixture": { "id": 2008, "date": "2026-06-12T13:30:00+00:00", "timestamp": 1781271000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 78, "name": "Bundesliga", "country": "Germany" },
+      "teams": { "home": { "name": "Bayer Leverkusen" }, "away": { "name": "RB Leipzig" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.10, "draw": 3.70, "away": 3.05 },
+      "homeRecentForm": ["W", "D", "W", "W"], "awayRecentForm": ["W", "W", "L", "W"]
+    },
+    {
+      "fixture": { "id": 2009, "date": "2026-06-12T16:00:00+00:00", "timestamp": 1781280000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 78, "name": "Bundesliga", "country": "Germany" },
+      "teams": { "home": { "name": "Eintracht Frankfurt" }, "away": { "name": "Stuttgart" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.60, "draw": 3.55, "away": 2.45 },
+      "homeRecentForm": ["W", "D", "L", "W"], "awayRecentForm": ["W", "W", "D", "L"]
+    },
+    {
+      "fixture": { "id": 2010, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 135, "name": "Serie A", "country": "Italy" },
+      "teams": { "home": { "name": "Inter Milan" }, "away": { "name": "AC Milan" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 1.95, "draw": 3.40, "away": 3.80 },
+      "homeRecentForm": ["W", "W", "D", "W"], "awayRecentForm": ["D", "W", "L", "W"]
+    },
+    {
+      "fixture": { "id": 2011, "date": "2026-06-12T13:30:00+00:00", "timestamp": 1781271000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 135, "name": "Serie A", "country": "Italy" },
+      "teams": { "home": { "name": "Juventus" }, "away": { "name": "Napoli" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.25, "draw": 3.10, "away": 3.25 },
+      "homeRecentForm": ["W", "D", "W", "L"], "awayRecentForm": ["W", "W", "D", "L"]
+    },
+    {
+      "fixture": { "id": 2012, "date": "2026-06-12T16:00:00+00:00", "timestamp": 1781280000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 135, "name": "Serie A", "country": "Italy" },
+      "teams": { "home": { "name": "Roma" }, "away": { "name": "Atalanta" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.75, "draw": 3.20, "away": 2.55 },
+      "homeRecentForm": ["W", "L", "D", "W"], "awayRecentForm": ["W", "D", "W", "W"]
+    },
+    {
+      "fixture": { "id": 2013, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 61, "name": "Ligue 1", "country": "France" },
+      "teams": { "home": { "name": "Paris Saint-Germain" }, "away": { "name": "Marseille" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 1.55, "draw": 4.20, "away": 5.40 },
+      "homeRecentForm": ["W", "W", "W", "D"], "awayRecentForm": ["W", "D", "L", "W"]
+    },
+    {
+      "fixture": { "id": 2014, "date": "2026-06-12T13:30:00+00:00", "timestamp": 1781271000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 61, "name": "Ligue 1", "country": "France" },
+      "teams": { "home": { "name": "Monaco" }, "away": { "name": "Lyon" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.05, "draw": 3.65, "away": 3.35 },
+      "homeRecentForm": ["W", "W", "L", "D"], "awayRecentForm": ["D", "W", "W", "L"]
+    },
+    {
+      "fixture": { "id": 2016, "date": "2026-06-12T11:00:00+00:00", "timestamp": 1781262000, "status": { "long": "Not Started", "short": "NS" } },
+      "league": { "id": 94, "name": "Primeira Liga", "country": "Portugal" },
+      "teams": { "home": { "name": "Benfica" }, "away": { "name": "Porto" } },
+      "goals": { "home": 0, "away": 0 },
+      "odds": { "home": 2.10, "draw": 3.35, "away": 3.35 },
+      "homeRecentForm": ["W", "W", "D", "W"], "awayRecentForm": ["W", "D", "W", "W"]
     }
   ]
 }

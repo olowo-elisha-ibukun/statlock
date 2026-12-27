@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "start": "node server.js",
-    "seed": "node seed/seedStatLock.js"
+    "seed": "node seed/seedStatLock.js",
+    "test": "node --test"
   },
   "keywords": [],
   "dependencies": {
