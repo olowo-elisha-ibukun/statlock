@@ -42,20 +42,43 @@ npm install
 
 ```bash
 VITE_SPORTS_API_KEY=your_api_sports_key_here
+MONGODB_URI=mongodb+srv://<username>:<password>@<cluster>/<database>?retryWrites=true&w=majority
 ```
 
-3. Start the dev server
+`MONGODB_URI` is required for the new data API and seed. The server can still serve the frontend without it, but MongoDB-backed routes will return HTTP 503. The API key can also be provided as `APISPORTS_KEY` or `API_SPORTS_KEY`.
+
+3. Seed the core configuration, vaults, and 30 default football whitelist clubs (safe to re-run):
+
+```bash
+npm run seed
+```
+
+4. Start the dev server
 
 ```bash
 npm run dev
 ```
 
-4. Open the local URL shown in the terminal.
+5. Open the local URL shown in the terminal.
+
+### Phase 1 API smoke test
+
+With `.env` configured and the server running, these PowerShell commands exercise the seeded routes and fixture fallback:
+
+```powershell
+Invoke-RestMethod http://localhost:3000/api/config
+Invoke-RestMethod http://localhost:3000/api/whitelist
+Invoke-RestMethod 'http://localhost:3000/api/fixtures?sport=football&date=2026-06-12'
+Invoke-RestMethod http://localhost:3000/api/ledger
+```
+
+The fixture endpoint serves the API-Sports payload shape used by the existing frontend, filters fixtures to whitelist clubs, caches results in MongoDB, and serves a stale cache or `src/data/sample-fixtures.json` with `stale` and `warning` fields if the upstream key or API request fails. Manual fixtures can be cached with `POST /api/fixtures/manual`; campaign entries use `POST /api/ledger/plays` and are subject to the governance guard.
 
 ## Environment Variables
 
 - `VITE_SPORTS_API_KEY` — used for local Vite development
-- `API_SPORTS_KEY` — supported for deployment environments like Render
+- `APISPORTS_KEY` or `API_SPORTS_KEY` — supported alternatives for the server-side sports API key
+- `MONGODB_URI` — MongoDB Atlas connection string used by API routes and seeding
 
 The app uses defensive environment detection so the key is never hardcoded in source.
 
@@ -73,7 +96,7 @@ npm run preview
 
 ## Deployment Notes
 
-For Render or similar static-hosting platforms, configure the environment variable `API_SPORTS_KEY` in the service dashboard.
+For Render or similar hosting platforms, configure `MONGODB_URI` and one of `VITE_SPORTS_API_KEY`, `APISPORTS_KEY`, or `API_SPORTS_KEY` in the service environment.
 
 If you need a production-ready Render setup, the build command is `npm run build` and the publish directory is the Vite build output.
 

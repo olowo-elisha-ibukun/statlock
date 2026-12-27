@@ -8,12 +8,14 @@
     "dev": "concurrently \"node server.js\" \"vite\"",
     "build": "vite build",
     "preview": "vite preview",
-    "start": "node server.js"
+    "start": "node server.js",
+    "seed": "node seed/seedStatLock.js"
   },
   "keywords": [],
   "dependencies": {
     "dotenv": "^16.3.1",
-    "express": "^4.22.2"
+    "express": "^4.22.2",
+    "mongoose": "^9.13.6"
   },
   "author": "",
   "license": "ISC",
